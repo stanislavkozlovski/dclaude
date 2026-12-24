@@ -444,11 +444,11 @@ docker build -t "dclaude:$(cat docs/VERSION)" .
 
 The image currently pins the installed CLI versions:
 
-- `@anthropic-ai/claude-code@2.1.353`
-- `@openai/codex@0.179.0`
+- `@anthropic-ai/claude-code@2.1.358`
+- `@openai/codex@0.180.0`
 - `cx 0.7.4`
 
-The Codex full-access launcher was validated against `codex-cli 0.179.0`, which supports `--dangerously-bypass-approvals-and-sandbox`.
+The Codex full-access launcher was validated against `codex-cli 0.180.0`, which supports `--dangerously-bypass-approvals-and-sandbox`.
 
 ## Launcher Updates
 
